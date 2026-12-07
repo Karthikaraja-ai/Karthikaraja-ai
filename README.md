@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <img src="./assets/banner.svg" width="100%" alt="Karthika Raja — AI/ML and Web Developer" />
+  <img src="./assets/banner.jpg" width="100%" alt="Karthika Raja — AI/ML and Web Developer" />
 
   <br />
 
