@@ -34,75 +34,47 @@ I am **Karthika Raja**, an **AI/ML &amp; Web Developer** focused on turning prac
 
 ---
 
-<p><sub><strong>02 / TECHNOLOGY ECOSYSTEM</strong></sub></p>
+<p><sub><strong>02 / TECH STACK</strong></sub></p>
 
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
-      <p><sub><strong>PROGRAMMING</strong></sub></p>
+      <p><sub><strong>PROGRAMMING &amp; WEB DEVELOPMENT</strong></sub></p>
       <p>
-        <img src="https://skillicons.dev/icons?i=py&theme=dark" width="42" height="42" alt="Python" title="Python" />&nbsp;
-        <img src="https://skillicons.dev/icons?i=js&theme=dark" width="42" height="42" alt="JavaScript" title="JavaScript" />&nbsp;
-        <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="42" height="42" alt="TypeScript" title="TypeScript" />&nbsp;
-        <img src="https://skillicons.dev/icons?i=html&theme=dark" width="42" height="42" alt="HTML5" title="HTML5" />&nbsp;
-        <img src="https://skillicons.dev/icons?i=css&theme=dark" width="42" height="42" alt="CSS3" title="CSS3" />&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="42" height="42" alt="SQL" title="SQL" />
+        <img src="https://skillicons.dev/icons?i=py&theme=dark" width="46" height="46" alt="Python" title="Python" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=html&theme=dark" width="46" height="46" alt="HTML5" title="HTML5" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=css&theme=dark" width="46" height="46" alt="CSS3" title="CSS3" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=js&theme=dark" width="46" height="46" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=react&theme=dark" width="46" height="46" alt="React" title="React" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="46" height="46" alt="TypeScript" title="TypeScript" />
       </p>
-      <sub>Python · JavaScript · TypeScript · HTML5 · CSS3 · SQL</sub>
     </td>
     <td width="50%" valign="top" align="center">
-      <p><sub><strong>AI &amp; MACHINE LEARNING</strong></sub></p>
+      <p><sub><strong>BACKEND &amp; DATABASE</strong></sub></p>
       <p>
-        <img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" width="42" height="42" alt="TensorFlow" title="TensorFlow" />&nbsp;
-        <img src="https://skillicons.dev/icons?i=sklearn&theme=dark" width="42" height="42" alt="Scikit-learn" title="Scikit-learn" />&nbsp;
-        <img src="https://skillicons.dev/icons?i=opencv&theme=dark" width="42" height="42" alt="OpenCV" title="OpenCV" />&nbsp;
-        <img src="https://skillicons.dev/icons?i=numpy&theme=dark" width="42" height="42" alt="NumPy" title="NumPy" />&nbsp;
-        <img src="https://skillicons.dev/icons?i=pandas&theme=dark" width="42" height="42" alt="Pandas" title="Pandas" />
+        <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="46" height="46" alt="FastAPI" title="FastAPI" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=flask&theme=dark" width="46" height="46" alt="Flask" title="Flask" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="46" height="46" alt="SQLite" title="SQLite" />
       </p>
-      <sub>TensorFlow · Scikit-learn · OpenCV · NumPy · Pandas</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <p><sub><strong>FRONTEND</strong></sub></p>
+      <p><sub><strong>MACHINE LEARNING &amp; DATA SCIENCE</strong></sub></p>
       <p>
-        <img src="https://skillicons.dev/icons?i=react&theme=dark" width="42" height="42" alt="React" title="React" />&nbsp;
-        <img src="https://skillicons.dev/icons?i=vite&theme=dark" width="42" height="42" alt="Vite" title="Vite" />&nbsp;
-        <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="42" height="42" alt="Tailwind CSS" title="Tailwind CSS" />
+        <img src="https://skillicons.dev/icons?i=numpy&theme=dark" width="46" height="46" alt="NumPy" title="NumPy" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=pandas&theme=dark" width="46" height="46" alt="Pandas" title="Pandas" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=sklearn&theme=dark" width="46" height="46" alt="Scikit-learn" title="Scikit-learn" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" width="46" height="46" alt="TensorFlow / Keras" title="TensorFlow / Keras" />
       </p>
-      <sub>React · Vite · Tailwind CSS</sub>
     </td>
     <td width="50%" valign="top" align="center">
-      <p><sub><strong>BACKEND</strong></sub></p>
+      <p><sub><strong>DEVELOPMENT TOOLS</strong></sub></p>
       <p>
-        <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="42" height="42" alt="FastAPI" title="FastAPI" />&nbsp;
-        <img src="https://skillicons.dev/icons?i=flask&theme=dark" width="42" height="42" alt="Flask" title="Flask" />&nbsp;
-        <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="42" height="42" alt="Node.js" title="Node.js" />
+        <img src="https://skillicons.dev/icons?i=git&theme=dark" width="46" height="46" alt="Git" title="Git" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=github&theme=dark" width="46" height="46" alt="GitHub" title="GitHub" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="46" height="46" alt="VS Code" title="VS Code" />
       </p>
-      <sub>FastAPI · Flask · Node.js</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <p><sub><strong>TOOLS &amp; WORKFLOW</strong></sub></p>
-      <p>
-        <img src="https://skillicons.dev/icons?i=git&theme=dark" width="42" height="42" alt="Git" title="Git" />&nbsp;
-        <img src="https://skillicons.dev/icons?i=github&theme=dark" width="42" height="42" alt="GitHub" title="GitHub" />&nbsp;
-        <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="42" height="42" alt="VS Code" title="VS Code" />&nbsp;
-        <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="42" height="42" alt="Docker" title="Docker" />&nbsp;
-        <img src="https://skillicons.dev/icons?i=postman&theme=dark" width="42" height="42" alt="Postman" title="Postman" />
-      </p>
-      <sub>Git · GitHub · VS Code · Docker · Postman</sub>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <p><sub><strong>AI TOOLS &amp; NOTEBOOKS</strong></sub></p>
-      <p>
-        <img src="https://skillicons.dev/icons?i=gemini&theme=dark" width="42" height="42" alt="Google Gemini" title="Google Gemini" />&nbsp;
-        <img src="https://skillicons.dev/icons?i=openai&theme=dark" width="42" height="42" alt="OpenAI" title="OpenAI" />&nbsp;
-        <img src="https://skillicons.dev/icons?i=jupyter&theme=dark" width="42" height="42" alt="Jupyter Notebook" title="Jupyter Notebook" />&nbsp;
-        <img src="https://skillicons.dev/icons?i=colab&theme=dark" width="42" height="42" alt="Google Colab" title="Google Colab" />
-      </p>
-      <sub>Gemini · OpenAI · Jupyter · Google Colab</sub>
     </td>
   </tr>
 </table>
@@ -298,11 +270,13 @@ I am **Karthika Raja**, an **AI/ML &amp; Web Developer** focused on turning prac
 
 ---
 
-<p><sub><strong>07 / CURRENT LEARNING FOCUS</strong></sub></p>
+<p><sub><strong>07 / CURRENTLY LEARNING</strong></sub></p>
 
-- **Data Structures &amp; Algorithms:** Strengthening problem-solving and algorithmic foundations in Python.
-- **Agentic AI &amp; Automation:** Designing multi-step tool-calling workflows and API-driven AI systems.
-- **Production Full-Stack Systems:** Containerization with Docker, relational database design, and clean API architecture.
+<sub>Exploring alongside core project work:</sub>
+
+- **Data Structures &amp; Algorithms** — building problem-solving and algorithmic foundations in Python.
+- **Agentic AI &amp; Intelligent Automation** — designing multi-step tool workflows and API-driven AI integrations.
+- **Docker &amp; Cloud Databases** — containerization and PostgreSQL / Neon deployment patterns.
 
 ---
 
