@@ -4,7 +4,7 @@
 
   <img src="./assets/banner.svg" width="100%" alt="Karthika Raja — AI/ML, Generative AI, and Web Development" />
 
-  <p><strong>Building thoughtful digital products with AI, machine learning, and modern web engineering.</strong></p>
+  <p><strong>AI/ML &amp; Web Developer — building multilingual AI assistants, clinical decision systems, and modern web applications.</strong></p>
 
   <p>
     <a href="https://karthika-raja-portfolio.vercel.app/">Portfolio</a> ·
@@ -19,16 +19,16 @@
 
 ## About
 
-I'm Karthika Raja, an aspiring AI/ML Engineer and Web Developer focused on turning practical problems into clear, reliable digital products.
+I build practical AI/ML systems and responsive web applications, combining machine learning foundations with clean, user-centered engineering.
 
-- Building full-stack AI applications, machine learning pipelines, and responsive web interfaces.
-- Exploring Generative AI, agentic workflows, and intelligent automation.
-- Focused on creating technology that is accessible, practical, and thoughtfully designed.
-- Open to meaningful collaborations, internships, and freelance opportunities.
+- **AI/ML &amp; Deep Learning:** Developing supervised models, CNNs, and audio/text pipelines with Python, Scikit-learn, and TensorFlow.
+- **Generative AI &amp; Automation:** Designing multilingual assistants, adaptive workflows, and API-driven AI integrations.
+- **Full-Stack Web Engineering:** Shipping accessible interfaces and REST backends with React, TypeScript, Tailwind CSS, and FastAPI.
+- **Availability:** Open to internships, technical collaborations, and freelance web or AI automation projects.
 
-## What I work with
+## Tech Stack
 
-**Languages & foundations**
+**Languages**
 
 ![Python](https://img.shields.io/badge/Python-172B2A?style=flat-square&logo=python&logoColor=F7F5F0)
 ![TypeScript](https://img.shields.io/badge/TypeScript-172B2A?style=flat-square&logo=typescript&logoColor=F7F5F0)
@@ -37,14 +37,14 @@ I'm Karthika Raja, an aspiring AI/ML Engineer and Web Developer focused on turni
 ![CSS3](https://img.shields.io/badge/CSS3-172B2A?style=flat-square&logo=css3&logoColor=F7F5F0)
 ![SQL](https://img.shields.io/badge/SQL-172B2A?style=flat-square&logo=postgresql&logoColor=F7F5F0)
 
-**AI, ML & backend**
+**AI, ML &amp; Backend**
 
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-6D9990?style=flat-square&logo=scikitlearn&logoColor=172B2A)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-6D9990?style=flat-square&logo=tensorflow&logoColor=172B2A)
 ![FastAPI](https://img.shields.io/badge/FastAPI-6D9990?style=flat-square&logo=fastapi&logoColor=172B2A)
 ![Flask](https://img.shields.io/badge/Flask-6D9990?style=flat-square&logo=flask&logoColor=172B2A)
 
-**Web & developer tools**
+**Web &amp; Tooling**
 
 ![React](https://img.shields.io/badge/React-172B2A?style=flat-square&logo=react&logoColor=F7F5F0)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-172B2A?style=flat-square&logo=tailwindcss&logoColor=F7F5F0)
@@ -52,18 +52,18 @@ I'm Karthika Raja, an aspiring AI/ML Engineer and Web Developer focused on turni
 ![Git](https://img.shields.io/badge/Git-172B2A?style=flat-square&logo=git&logoColor=F7F5F0)
 ![GitHub](https://img.shields.io/badge/GitHub-172B2A?style=flat-square&logo=github&logoColor=F7F5F0)
 
-## Selected projects
+## Featured Projects
 
-| Project | What it does | Links |
+| Project | Summary &amp; Stack | Links |
 |---|---|---|
-| **[KuralAI](https://github.com/Karthikaraja-ai/KuralAI)** | Voice-first learning assistant combining tutoring and translation in English, Tamil, and Tanglish. | [Live demo](https://kural-ai-eta.vercel.app/) |
-| **[AIHC](https://github.com/Karthikaraja-ai/AIHC)** | Bilingual AI healthcare pre-consultation, OCR lab summarizer, and emergency symptom detection system. | [Live demo](https://aihc-eight.vercel.app) |
-| **[BrandGuard AI](https://github.com/Karthikaraja-ai/BrandGuard-AI)** | Content compliance tool for reviewing draft copy against brand rules and prohibited phrases. | [Live demo](https://brand-guard-ai-chi.vercel.app) |
-| **[Handwritten Character Recognition](https://github.com/Karthikaraja-ai/Handwritten-Character-Recognition)** | CNN-based handwritten digit and character classification trained on EMNIST Balanced. | [Repository](https://github.com/Karthikaraja-ai/Handwritten-Character-Recognition) |
-| **[Speech Emotion Recognition](https://github.com/Karthikaraja-ai/Speech-Emotion-Recognition)** | Deep learning model for classifying emotions from speech audio using MFCC features and RAVDESS. | [Repository](https://github.com/Karthikaraja-ai/Speech-Emotion-Recognition) |
-| **[Credit Scoring Model](https://github.com/Karthikaraja-ai/Credit-Scoring-Model)** | Supervised ML pipeline comparing Logistic Regression, Decision Tree, and Random Forest for credit risk. | [Repository](https://github.com/Karthikaraja-ai/Credit-Scoring-Model) |
-| **[Email Spam Classifier](https://github.com/Karthikaraja-ai/Email_Spam_Classifier)** | Flask web application using TF-IDF and NLTK to classify emails as Spam or Ham. | [Live demo](https://email-spam-classifier-1-zx8g.onrender.com/) |
-| **[Personal Portfolio](https://github.com/Karthikaraja-ai/Karthika-Raja-Portfolio)** | Interactive illustrated portfolio showcasing projects, skills, and achievements. | [Visit website](https://karthika-raja-portfolio.vercel.app/) |
+| **[KuralAI](https://github.com/Karthikaraja-ai/KuralAI)** | Voice-first learning and translation assistant supporting English, Tamil, and Tanglish. · *FastAPI, React, TypeScript, Gemini* | [Live demo](https://kural-ai-eta.vercel.app/) · [Repo](https://github.com/Karthikaraja-ai/KuralAI) |
+| **[AIHC](https://github.com/Karthikaraja-ai/AIHC)** | Bilingual healthcare pre-consultation, lab report OCR summarizer, and emergency triage system. · *FastAPI, React, TypeScript* | [Live demo](https://aihc-eight.vercel.app) · [Repo](https://github.com/Karthikaraja-ai/AIHC) |
+| **[BrandGuard AI](https://github.com/Karthikaraja-ai/BrandGuard-AI)** | Content compliance tool for reviewing draft copy against brand guidelines and prohibited phrases. · *React, Vite, CSS* | [Live demo](https://brand-guard-ai-chi.vercel.app) · [Repo](https://github.com/Karthikaraja-ai/BrandGuard-AI) |
+| **[Handwritten Character Recognition](https://github.com/Karthikaraja-ai/Handwritten-Character-Recognition)** | CNN-based handwritten digit and character classifier trained on the EMNIST Balanced dataset. · *Python, TensorFlow* | [Repo](https://github.com/Karthikaraja-ai/Handwritten-Character-Recognition) |
+| **[Speech Emotion Recognition](https://github.com/Karthikaraja-ai/Speech-Emotion-Recognition)** | Deep learning model for classifying emotions from speech audio using MFCC features and RAVDESS. · *Python, TensorFlow, Librosa* | [Repo](https://github.com/Karthikaraja-ai/Speech-Emotion-Recognition) |
+| **[Credit Scoring Model](https://github.com/Karthikaraja-ai/Credit-Scoring-Model)** | Modular ML pipeline comparing Logistic Regression, Decision Tree, and Random Forest for credit risk. · *Python, Scikit-learn* | [Repo](https://github.com/Karthikaraja-ai/Credit-Scoring-Model) |
+
+*View the full project archive and case studies at [karthika-raja-portfolio.vercel.app/projects](https://karthika-raja-portfolio.vercel.app/projects).*
 
 ## GitHub at a glance
 
@@ -79,5 +79,5 @@ I'm Karthika Raja, an aspiring AI/ML Engineer and Web Developer focused on turni
 ---
 
 <div align="center">
-  <sub>Explore more work at <a href="https://karthika-raja-portfolio.vercel.app/">karthika-raja-portfolio.vercel.app</a> · Connect on <a href="https://www.linkedin.com/in/karthikaraja-k04a/">LinkedIn</a></sub>
+  <sub>Portfolio: <a href="https://karthika-raja-portfolio.vercel.app/">karthika-raja-portfolio.vercel.app</a> · LinkedIn: <a href="https://www.linkedin.com/in/karthikaraja-k04a/">karthikaraja-k04a</a> · Email: <a href="mailto:karthikaraja112008@gmail.com">karthikaraja112008@gmail.com</a></sub>
 </div>
