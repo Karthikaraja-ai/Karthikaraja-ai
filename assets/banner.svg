@@ -1,0 +1,49 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Karthika Raja — AI/ML, Generative AI, and Web Development">
+  <!-- Background: Deep Teal -->
+  <rect width="1200" height="300" rx="8" fill="#172B2A" />
+
+  <!-- Subtle Editorial Hairline Frame -->
+  <rect x="20" y="20" width="1160" height="260" rx="4" stroke="#6D9990" stroke-opacity="0.22" stroke-width="1" />
+
+  <!-- Asymmetric Vertical Editorial Rule -->
+  <line x1="76" y1="58" x2="76" y2="242" stroke="#6D9990" stroke-width="2" stroke-opacity="0.75" />
+
+  <!-- Subtle Geometric Node Motif (Right Side) -->
+  <g stroke="#6D9990" stroke-opacity="0.24" stroke-width="1">
+    <line x1="880" y1="84" x2="990" y2="128" />
+    <line x1="990" y1="128" x2="1084" y2="82" />
+    <line x1="990" y1="128" x2="1050" y2="210" />
+    <line x1="880" y1="84" x2="920" y2="196" />
+    <line x1="920" y1="196" x2="1050" y2="210" />
+    <circle cx="990" cy="128" r="54" stroke-opacity="0.14" />
+    <circle cx="990" cy="128" r="92" stroke-opacity="0.08" stroke-dasharray="4 6" />
+  </g>
+  <g fill="#6D9990" fill-opacity="0.65">
+    <circle cx="880" cy="84" r="3.5" />
+    <circle cx="990" cy="128" r="5" fill="#F7F5F0" fill-opacity="0.85" />
+    <circle cx="1084" cy="82" r="3.5" />
+    <circle cx="920" cy="196" r="3.5" />
+    <circle cx="1050" cy="210" r="4" />
+  </g>
+
+  <!-- Eyebrow -->
+  <text x="104" y="88" fill="#6D9990" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="2.4">
+    AI / ML  ·  GENERATIVE AI  ·  WEB DEVELOPMENT
+  </text>
+
+  <!-- Display Name -->
+  <text x="104" y="152" fill="#F7F5F0" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="54" font-weight="600" letter-spacing="-0.5">
+    Karthika Raja
+  </text>
+
+  <!-- Subtitle -->
+  <text x="104" y="196" fill="#F7F5F0" fill-opacity="0.86" font-family="'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400">
+    Building intelligent systems, machine learning models, and modern web experiences.
+  </text>
+
+  <!-- Bottom Divider & Portfolio Link -->
+  <line x1="104" y1="224" x2="780" y2="224" stroke="#6D9990" stroke-opacity="0.25" stroke-width="1" />
+  <text x="104" y="248" fill="#6D9990" font-family="'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="0.6">
+    karthika-raja-portfolio.vercel.app
+  </text>
+</svg>
